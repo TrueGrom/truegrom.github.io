@@ -11,9 +11,20 @@ Full skill: [SKILL.md](https://github.com/TrueGrom/truegrom.github.io/blob/maste
 
 ## Install
 
+### Install with your coding agent
+
+Open your app repo in the agent and paste this prompt:
+
+```text
+Install the using-fdkit skill in this repository using your project-level skills directory.
+https://raw.githubusercontent.com/TrueGrom/truegrom.github.io/master/using-fdkit/SKILL.md
+```
+
+### Install manually
+
 Run these from your app repo root.
 
-### Claude Code
+#### Claude Code
 
 Skills under `.claude/skills/` load automatically:
 
@@ -25,7 +36,7 @@ curl -fsSL -o .claude/skills/using-fdkit/SKILL.md \
 
 
 
-### Cursor
+#### Cursor
 
 ```bash
 mkdir -p .cursor/skills/using-fdkit
@@ -35,7 +46,7 @@ curl -fsSL -o .cursor/skills/using-fdkit/SKILL.md \
 
 
 
-### Codex
+#### Codex
 
 Codex picks up repo skills from `.agents/skills/` (ChatGPT desktop app and CLI):
 
@@ -47,7 +58,7 @@ curl -fsSL -o .agents/skills/using-fdkit/SKILL.md \
 
 Restart Codex if the skill doesn’t show up right away.
 
-### Other agents
+#### Other agents
 
 Copy the skill file into your agent’s instructions (`AGENTS.md`, project rules, or a system prompt), or into `.agents/skills/using-fdkit/SKILL.md` if the tool supports [Agent Skills](https://agentskills.io). Same file: [raw URL](https://raw.githubusercontent.com/TrueGrom/truegrom.github.io/master/using-fdkit/SKILL.md).
 
