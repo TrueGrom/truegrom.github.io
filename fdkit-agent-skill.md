@@ -9,6 +9,9 @@ Drop this skill into your **app** repo so Cursor, Claude Code, Codex, or another
 
 Full skill: [SKILL.md](https://github.com/TrueGrom/truegrom.github.io/blob/master/using-fdkit/SKILL.md).
 
+Check the [FdKit overview]({{ "/" | relative_url }}) for the minimum Android version of the
+published SDK.
+
 ## Install
 
 ### Install with your coding agent
