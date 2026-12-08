@@ -10,8 +10,7 @@ title: FdKit — Android Fast Development Kit
 
 Modular Android SDK with state, networking, logging, and slot-based Compose UI.
 
-**Minimum Android version:** FdKit 0.3.1 requires **Android 8.0 (API 26)**. Support for
-**Android 7.0 (API 24)** is pending a Maven Central release.
+**Minimum Android version:** Android 7.0 (API 24).
 
 Example — declare the BOM once, then add only the modules you need:
 
